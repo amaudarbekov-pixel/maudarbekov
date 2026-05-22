@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Swim Creator — ИИ-агент для Instagram</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #0a0a1a 0%, #0d1b3e 50%, #0a0a1a 100%);
+      color: #e2e8f0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .container {
+      max-width: 700px;
+      padding: 40px 24px;
+      text-align: center;
+    }
+    .logo {
+      width: 64px; height: 64px;
+      background: linear-gradient(135deg, #3b82f6, #22d3ee);
+      border-radius: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+    .logo svg { width: 36px; height: 36px; }
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #fff, #22d3ee);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 12px;
+    }
+    .subtitle {
+      font-size: 1.1rem;
+      color: #94a3b8;
+      margin-bottom: 40px;
+      line-height: 1.6;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 40px;
+      text-align: left;
+    }
+    .feature {
+      background: rgba(30, 41, 59, 0.6);
+      border: 1px solid rgba(51, 65, 85, 0.5);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .feature h3 {
+      font-size: 0.95rem;
+      color: #22d3ee;
+      margin-bottom: 6px;
+    }
+    .feature p {
+      font-size: 0.82rem;
+      color: #94a3b8;
+      line-height: 1.5;
+    }
+    .cta {
+      display: inline-block;
+      padding: 14px 40px;
+      background: linear-gradient(135deg, #3b82f6, #22d3ee);
+      color: #fff;
+      font-weight: 600;
+      font-size: 1rem;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+    .cta:hover { opacity: 0.9; }
+    .tech {
+      margin-top: 32px;
+      font-size: 0.75rem;
+      color: #64748b;
+    }
+    .tech a { color: #22d3ee; text-decoration: none; }
+    @media (max-width: 600px) {
+      .features { grid-template-columns: 1fr; }
+      h1 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+        <path d="M3 15c2.483 0 4.345-3 6-3s3.517 3 6 3 4.345-3 6-3" stroke-linecap="round"/>
+        <path d="M3 19c2.483 0 4.345-3 6-3s3.517 3 6 3 4.345-3 6-3" stroke-linecap="round"/>
+        <path d="M3 11c2.483 0 4.345-3 6-3s3.517 3 6 3 4.345-3 6-3" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <h1>AI Swim Creator</h1>
+    <p class="subtitle">
+      ИИ-агент для ведения Instagram. Загружай тренировки — получай готовые посты, рилсы, хэштеги и стратегию контента.
+    </p>
+
+    <div class="features">
+      <div class="feature">
+        <h3>🎯 Hooks & Captions</h3>
+        <p>ИИ генерирует цепляющие хуки для первых 3 секунд + подписи на русском и английском</p>
+      </div>
+      <div class="feature">
+        <h3>🎬 Reel Scripts</h3>
+        <p>Готовые сценарии рилсов с таймкодами: хук, контекст, кульминация, CTA</p>
+      </div>
+      <div class="feature">
+        <h3>🧠 Narrative Engine</h3>
+        <p>Underdog, ultra mentality, rivalry — ИИ выбирает нарратив под твою тренировку</p>
+      </div>
+      <div class="feature">
+        <h3>📊 Viral Score</h3>
+        <p>Оценка вирусного потенциала, лучшее время постинга и платформа для каждого поста</p>
+      </div>
+    </div>
+
+    <a class="cta" href="https://code.oqu.kz/proxy/3006/login">Открыть приложение →</a>
+
+    <div class="tech">
+      FastAPI + Next.js + TypeScript &nbsp;|&nbsp;
+      <a href="https://git.oqu.kz/vibe/maudarbekov">Исходный код на Gitea</a>
+    </div>
+  </div>
+</body>
+</html>
