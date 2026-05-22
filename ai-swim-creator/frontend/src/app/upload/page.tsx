@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, FormEvent, useCallback } from "react";
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/lib/navigation";
 import { motion } from "framer-motion";
 import { CloudArrowUpIcon } from "@heroicons/react/24/outline";
 import AppShell from "@/components/AppShell";
@@ -39,8 +39,8 @@ export default function UploadPage() {
     e.preventDefault();
     try {
       await addTraining({
-        distance: parseInt(distance),
-        pace,
+        distance: parseFloat(distance),
+        pace: parseFloat(pace),
         heart_rate: parseInt(heartRate),
         swim_type: swimType,
         fatigue_score: fatigueScore,
@@ -55,7 +55,7 @@ export default function UploadPage() {
   return (
     <AppShell>
       <div className="mx-auto max-w-2xl">
-        <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
+        <motion.div initial={{ opacity: 1, y: 0 }} animate={{ opacity: 1, y: 0 }}>
           <h1 className="text-2xl font-bold text-white">Upload Training</h1>
           <p className="mt-1 text-sm text-slate-400">Log your swim session for AI content generation</p>
         </motion.div>
@@ -63,7 +63,7 @@ export default function UploadPage() {
         <motion.form
           onSubmit={handleSubmit}
           className="mt-6 space-y-6 rounded-xl border border-slate-700 bg-slate-800 p-6"
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 0 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1 }}
         >
@@ -86,16 +86,19 @@ export default function UploadPage() {
 
             <div>
               <label htmlFor="pace" className="mb-1.5 block text-sm font-medium text-slate-300">
-                Pace (per 100m)
+                Pace (min per 100m, e.g. 1.45)
               </label>
               <input
                 id="pace"
-                type="text"
+                type="number"
+                step="0.01"
                 value={pace}
                 onChange={(e) => setPace(e.target.value)}
                 required
+                min={0.5}
+                max={10}
                 className="w-full rounded-lg border border-slate-700 bg-slate-900 px-4 py-2.5 text-white placeholder-slate-500 focus:border-cyan-400 focus:outline-none focus:ring-1 focus:ring-cyan-400"
-                placeholder="1:32/100m"
+                placeholder="1.45"
               />
             </div>
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
+import NavLink from "@/components/NavLink";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import {
@@ -48,7 +48,7 @@ export default function Sidebar() {
         {navItems.map((item) => {
           const isActive = pathname === item.href || pathname?.startsWith(item.href + "/");
           return (
-            <Link
+            <NavLink
               key={item.href}
               href={item.href}
               onClick={() => setMobileOpen(false)}
@@ -60,7 +60,7 @@ export default function Sidebar() {
             >
               <item.icon className="h-4 w-4 shrink-0" />
               {!collapsed && <span>{item.label}</span>}
-            </Link>
+            </NavLink>
           );
         })}
       </nav>
@@ -98,7 +98,7 @@ export default function Sidebar() {
         {mobileOpen && (
           <motion.div
             className="fixed inset-0 z-40 bg-black/60 lg:hidden"
-            initial={{ opacity: 0 }}
+            initial={{ opacity: 1 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={() => setMobileOpen(false)}

@@ -1,8 +1,8 @@
 "use client";
 
 import { useState, FormEvent } from "react";
-import { useRouter } from "next/navigation";
-import Link from "next/link";
+import { useRouter } from "@/lib/navigation";
+import NavLink from "@/components/NavLink";
 import { motion } from "framer-motion";
 import { useAuthStore } from "@/store/authStore";
 
@@ -33,9 +33,8 @@ export default function LoginPage() {
 
       <motion.div
         className="relative z-10 w-full max-w-md px-4"
-        initial={{ opacity: 0, y: 20 }}
+        initial={{ opacity: 1, y: 0 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5 }}
       >
         <div className="rounded-xl border border-slate-700/50 bg-slate-900/80 p-6 shadow-2xl backdrop-blur-xl">
           <div className="mb-5 text-center">
@@ -98,9 +97,9 @@ export default function LoginPage() {
 
           <p className="mt-4 text-center text-xs text-slate-400">
             Don&apos;t have an account?{" "}
-            <Link href="/register" className="font-medium text-cyan-400 hover:text-cyan-300">
+            <NavLink href="/register" className="font-medium text-cyan-400 hover:text-cyan-300">
               Sign up
-            </Link>
+            </NavLink>
           </p>
         </div>
       </motion.div>

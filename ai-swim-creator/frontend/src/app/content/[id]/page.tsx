@@ -61,7 +61,7 @@ export default function ContentDetailPage() {
   return (
     <AppShell>
       <div className="mx-auto max-w-5xl">
-        <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
+        <motion.div initial={{ opacity: 1, y: 0 }} animate={{ opacity: 1, y: 0 }}>
           <h1 className="text-2xl font-bold text-white">Content Detail</h1>
           <p className="mt-1 text-sm text-slate-400">Edit and preview your generated content</p>
         </motion.div>
@@ -71,7 +71,7 @@ export default function ContentDetailPage() {
           <div className="space-y-4 lg:col-span-3">
             <motion.div
               className="rounded-xl border border-slate-700 bg-slate-800 p-5"
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 1, y: 0 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.1 }}
             >
@@ -106,7 +106,7 @@ export default function ContentDetailPage() {
 
             <motion.div
               className="space-y-4 rounded-xl border border-slate-700 bg-slate-800 p-5"
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 1, y: 0 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.15 }}
             >
@@ -173,7 +173,7 @@ export default function ContentDetailPage() {
           {/* Phone Preview */}
           <div className="lg:col-span-2">
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 1, y: 0 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2 }}
             >

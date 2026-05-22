@@ -56,7 +56,7 @@ export default function TrainingCard({ training, onGenerate }: TrainingCardProps
       <div className="mt-2 grid grid-cols-2 gap-2">
         <div>
           <p className="text-[10px] text-slate-500">Pace</p>
-          <p className="text-xs font-medium text-slate-200">{training.pace}</p>
+          <p className="text-xs font-medium text-slate-200">{training.pace}/100m</p>
         </div>
         <div>
           <p className="text-[10px] text-slate-500">Heart Rate</p>

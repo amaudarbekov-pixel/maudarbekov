@@ -30,7 +30,7 @@ export default function NarrativePanel({
     <div className="space-y-4">
       <motion.div
         className={`rounded-xl bg-gradient-to-r ${style.gradient} p-5`}
-        initial={{ opacity: 0, y: 10 }}
+        initial={{ opacity: 1, y: 0 }}
         animate={{ opacity: 1, y: 0 }}
       >
         <div className="flex items-center gap-3">

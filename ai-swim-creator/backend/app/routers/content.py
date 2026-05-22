@@ -43,8 +43,8 @@ async def generate_content(
         caption=generate_caption(training),
         hook=generate_hook(training),
         script=generate_script(training),
-        hashtags=generate_hashtags(),
-        cta=generate_cta(),
+        hashtags=generate_hashtags(training, data.platform),
+        cta=generate_cta(training),
         platform=data.platform,
         status="draft",
     )

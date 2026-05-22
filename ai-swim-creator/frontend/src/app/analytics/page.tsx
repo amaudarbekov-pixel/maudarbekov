@@ -49,7 +49,7 @@ export default function AnalyticsPage() {
   return (
     <AppShell>
       <div className="mx-auto max-w-7xl space-y-6">
-        <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
+        <motion.div initial={{ opacity: 1, y: 0 }} animate={{ opacity: 1, y: 0 }}>
           <h1 className="text-2xl font-bold text-white">Analytics</h1>
           <p className="mt-1 text-sm text-slate-400">Track your content performance</p>
         </motion.div>
@@ -84,7 +84,7 @@ export default function AnalyticsPage() {
 
         {/* Chart */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 0 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1 }}
         >
@@ -95,7 +95,7 @@ export default function AnalyticsPage() {
           {/* Best Performing Content */}
           <motion.div
             className="rounded-xl border border-slate-700 bg-slate-800 p-5"
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 1, y: 0 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.15 }}
           >
@@ -122,7 +122,7 @@ export default function AnalyticsPage() {
           {/* Best Posting Times */}
           <motion.div
             className="rounded-xl border border-slate-700 bg-slate-800 p-5"
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 1, y: 0 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
           >

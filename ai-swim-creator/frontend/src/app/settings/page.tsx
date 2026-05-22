@@ -35,7 +35,7 @@ export default function SettingsPage() {
 
         {/* Publishing Settings */}
         <motion.section
-          initial={{ opacity: 0, y: 10 }}
+          initial={{ opacity: 1, y: 0 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1 }}
         >
@@ -110,7 +110,7 @@ export default function SettingsPage() {
 
         {/* Account Section */}
         <motion.section
-          initial={{ opacity: 0, y: 10 }}
+          initial={{ opacity: 1, y: 0 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2 }}
         >

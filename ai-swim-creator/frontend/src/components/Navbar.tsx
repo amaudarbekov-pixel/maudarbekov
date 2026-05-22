@@ -1,7 +1,7 @@
 "use client";
 
 import { useAuthStore } from "@/store/authStore";
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/lib/navigation";
 import { BellIcon, ArrowRightStartOnRectangleIcon } from "@heroicons/react/24/outline";
 
 export default function Navbar() {

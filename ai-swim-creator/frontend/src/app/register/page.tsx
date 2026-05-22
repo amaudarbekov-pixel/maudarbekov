@@ -1,8 +1,8 @@
 "use client";
 
 import { useState, FormEvent } from "react";
-import { useRouter } from "next/navigation";
-import Link from "next/link";
+import { useRouter } from "@/lib/navigation";
+import NavLink from "@/components/NavLink";
 import { motion } from "framer-motion";
 import { api } from "@/lib/api";
 
@@ -37,7 +37,7 @@ export default function RegisterPage() {
 
       <motion.div
         className="relative z-10 w-full max-w-md px-4"
-        initial={{ opacity: 0, y: 20 }}
+        initial={{ opacity: 1, y: 0 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
       >
@@ -101,9 +101,9 @@ export default function RegisterPage() {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 required
-                minLength={6}
+                minLength={8}
                 className="w-full rounded-lg border border-slate-700 bg-slate-800/50 px-4 py-2.5 text-white placeholder-slate-500 transition-colors focus:border-cyan-400 focus:outline-none focus:ring-1 focus:ring-cyan-400"
-                placeholder="Min 6 characters"
+                placeholder="Min 8 characters"
               />
             </div>
 
@@ -118,9 +118,9 @@ export default function RegisterPage() {
 
           <p className="mt-6 text-center text-sm text-slate-400">
             Already have an account?{" "}
-            <Link href="/login" className="font-medium text-cyan-400 hover:text-cyan-300">
+            <NavLink href="/login" className="font-medium text-cyan-400 hover:text-cyan-300">
               Sign in
-            </Link>
+            </NavLink>
           </p>
         </div>
       </motion.div>

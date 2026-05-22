@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/lib/navigation";
 import { motion } from "framer-motion";
 import {
   ClipboardDocumentListIcon,
@@ -49,7 +49,7 @@ export default function DashboardPage() {
   return (
     <AppShell>
       <div className="mx-auto max-w-6xl space-y-4">
-        <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
+        <motion.div initial={{ opacity: 1, y: 0 }} animate={{ opacity: 1, y: 0 }}>
           <h1 className="text-lg font-bold text-white">Dashboard</h1>
           <p className="text-xs text-slate-400">Your swimming content hub</p>
         </motion.div>

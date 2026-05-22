@@ -48,7 +48,7 @@ export default function InstagramConnect() {
   if (connected && account) {
     return (
       <motion.div
-        initial={{ opacity: 0, y: 10 }}
+        initial={{ opacity: 1, y: 0 }}
         animate={{ opacity: 1, y: 0 }}
         className="rounded-xl border border-slate-700 bg-slate-800 p-6"
       >
@@ -86,7 +86,7 @@ export default function InstagramConnect() {
   return (
     <>
       <motion.div
-        initial={{ opacity: 0, y: 10 }}
+        initial={{ opacity: 1, y: 0 }}
         animate={{ opacity: 1, y: 0 }}
         className="rounded-xl border border-slate-700 bg-slate-800 p-6"
       >
@@ -116,14 +116,14 @@ export default function InstagramConnect() {
           <>
             <motion.div
               className="fixed inset-0 z-50 bg-black/60"
-              initial={{ opacity: 0 }}
+              initial={{ opacity: 1 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={oauthStep === "success" ? closeModal : undefined}
             />
             <motion.div
               className="fixed left-1/2 top-1/2 z-50 w-full max-w-md -translate-x-1/2 -translate-y-1/2 rounded-2xl border border-slate-700 bg-slate-800 p-8"
-              initial={{ opacity: 0, scale: 0.95, y: 10 }}
+              initial={{ opacity: 1, scale: 1, y: 0 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.95, y: 10 }}
             >
@@ -136,7 +136,7 @@ export default function InstagramConnect() {
                   {oauthStep === "redirecting" && (
                     <motion.div
                       key="redirecting"
-                      initial={{ opacity: 0 }}
+                      initial={{ opacity: 1 }}
                       animate={{ opacity: 1 }}
                       exit={{ opacity: 0 }}
                     >
@@ -153,7 +153,7 @@ export default function InstagramConnect() {
                   {oauthStep === "authorizing" && (
                     <motion.div
                       key="authorizing"
-                      initial={{ opacity: 0 }}
+                      initial={{ opacity: 1 }}
                       animate={{ opacity: 1 }}
                       exit={{ opacity: 0 }}
                     >
@@ -170,7 +170,7 @@ export default function InstagramConnect() {
                   {oauthStep === "success" && (
                     <motion.div
                       key="success"
-                      initial={{ opacity: 0, scale: 0.9 }}
+                      initial={{ opacity: 1, scale: 1 }}
                       animate={{ opacity: 1, scale: 1 }}
                       exit={{ opacity: 0 }}
                     >

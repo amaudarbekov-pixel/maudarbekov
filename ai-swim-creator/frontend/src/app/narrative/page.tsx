@@ -74,7 +74,7 @@ export default function NarrativePage() {
   return (
     <AppShell>
       <div className="mx-auto max-w-7xl space-y-6">
-        <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
+        <motion.div initial={{ opacity: 1, y: 0 }} animate={{ opacity: 1, y: 0 }}>
           <h1 className="text-2xl font-bold text-white">Narrative Engine</h1>
           <p className="mt-1 text-sm text-slate-400">
             Shape your storytelling identity and generate compelling hooks
@@ -86,7 +86,7 @@ export default function NarrativePage() {
           <div className="space-y-4">
             <motion.div
               className="rounded-xl border border-slate-700 bg-slate-800 p-5"
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 1, y: 0 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.05 }}
             >
@@ -110,7 +110,7 @@ export default function NarrativePage() {
 
             <motion.div
               className="rounded-xl border border-slate-700 bg-slate-800 p-5"
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 1, y: 0 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.1 }}
             >
@@ -130,7 +130,7 @@ export default function NarrativePage() {
 
             <motion.div
               className="rounded-xl border border-slate-700 bg-slate-800 p-5"
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 1, y: 0 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.15 }}
             >
@@ -155,7 +155,7 @@ export default function NarrativePage() {
             {category === "Rivalry" && (
               <motion.div
                 className="rounded-xl border border-slate-700 bg-slate-800 p-5"
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 1, y: 0 }}
                 animate={{ opacity: 1, y: 0 }}
               >
                 <h2 className="mb-4 font-semibold text-white">Rivalry Settings</h2>
@@ -200,7 +200,7 @@ export default function NarrativePage() {
           <div>
             <motion.div
               className="rounded-xl border border-slate-700 bg-slate-800 p-5"
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 1, y: 0 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2 }}
             >

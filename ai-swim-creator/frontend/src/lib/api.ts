@@ -41,7 +41,7 @@ export interface User {
 export interface Training {
   id: string;
   distance: number;
-  pace: string;
+  pace: number;
   heart_rate: number;
   swim_type: string;
   fatigue_score: number;
