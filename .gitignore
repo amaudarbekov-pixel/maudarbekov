@@ -25,6 +25,10 @@ target/
 *.db
 *.log
 
+# archives
+*.tar.gz
+*.zip
+
 # OS / IDE
 .DS_Store
 .claude/
