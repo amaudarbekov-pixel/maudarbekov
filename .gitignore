@@ -1,0 +1,31 @@
+# secrets
+.env
+.env.local
+credentials*.json
+secrets.json
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# build artifacts
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.next/
+dist/
+build/
+out/
+target/
+
+# data
+*.sqlite*
+*.db
+*.log
+
+# OS / IDE
+.DS_Store
+.claude/
+.idea/
